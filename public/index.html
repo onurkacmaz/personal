@@ -252,9 +252,9 @@ html:not([data-blog="on"]) [data-blog-only]{display:none!important}
             <div class="shot" style="aspect-ratio:1100/541"><img src="img/togul-2.jpg" alt="Togul dashboard" loading="lazy"></div>
           </div>
           <ul class="bul">
-            <li>Go API on Fiber with a pure <b>flag evaluation engine</b>, multi-tenancy, audit logging and billing through Stripe and LemonSqueezy.</li>
+            <li>Go API on Fiber with a pure <b>flag evaluation engine</b>, multi-tenancy, audit logging and billing through Polar.</li>
             <li><b>SSE fan-out</b> pushes cache invalidation to connected SDKs, so flipping a flag reaches production without a redeploy.</li>
-            <li><b>Five official SDKs</b> — Go, JavaScript/Next.js, PHP, Laravel and Ruby — all built against one OpenAPI contract.</li>
+            <li><b>Six official SDKs</b> — Go, JavaScript/Next.js, PHP, Laravel, Ruby and Python — all built against one OpenAPI contract.</li>
             <li>Next.js dashboard, a <b>Terraform provider</b> for managing flags as code, and a CLI for scripting and CI/CD.</li>
             <li>Runs on Kubernetes with PostgreSQL, Redis and MongoDB, with infrastructure kept in its own repo and its own pipeline.</li>
           </ul>
@@ -284,12 +284,12 @@ html:not([data-blog="on"]) [data-blog-only]{display:none!important}
           <ul class="bul">
             <li><b>HTTP, keyword and heartbeat monitors</b> on scheduled checks, with incidents, acknowledgements and e-mail and webhook alerts.</li>
             <li><b>Public status pages</b> built from an organization's monitors, with 90 days of daily uptime and incident updates.</li>
-            <li>Multi-tenant from the start: organizations, custom roles, 2FA, audit log, GDPR export and <b>Stripe billing</b> with plan limits.</li>
+            <li>Multi-tenant from the start: organizations, custom roles, 2FA, audit log, GDPR export and <b>Paddle billing</b> with plan limits.</li>
             <li>Laravel API and a Next.js app, in English and Turkish. Its feature flags run on <b>Togul</b>, and Togul's status page runs on Kule.</li>
           </ul>
           <div class="meta-row">
             <span class="tag">PHP</span><span class="tag">Laravel</span><span class="tag">Next.js</span><span class="tag">TypeScript</span>
-            <span class="tag">PostgreSQL</span><span class="tag">Redis</span><span class="tag">Stripe</span>
+            <span class="tag">PostgreSQL</span><span class="tag">Redis</span><span class="tag">Paddle</span>
           </div>
           <div class="links">
             <a href="https://kule.watch" target="_blank" rel="noopener">kule.watch</a>
@@ -310,13 +310,12 @@ html:not([data-blog="on"]) [data-blog-only]{display:none!important}
           </div>
           <ul class="bul">
             <li>A tabbed terminal makes you remember which tab is which. Mesa gives every session a <b>position</b> you can navigate spatially.</li>
-            <li>Browser panes sit on the same canvas, so the thing you are building and the page you are checking it on are side by side rather than behind each other.</li>
-            <li>Electron and React on top, <b>node-pty</b> driving the real shells underneath.</li>
-            <li>Ships as a <b>.dmg</b> for Apple Silicon, MIT licensed.</li>
+            <li>Each pane is a real login shell on a pty, with <b>alacritty_terminal</b>'s grid and scrollback underneath.</li>
+            <li>Version 2 is a ground-up rewrite in <b>Rust</b> on <b>GPUI</b>, Zed's GPU-accelerated UI framework.</li>
+            <li>Ships as a <b>.dmg</b> for Apple Silicon, unsigned but MIT licensed.</li>
           </ul>
           <div class="meta-row">
-            <span class="tag">Electron</span><span class="tag">React</span><span class="tag">JavaScript</span>
-            <span class="tag">node-pty</span><span class="tag">Vite</span>
+            <span class="tag">Rust</span><span class="tag">GPUI</span><span class="tag">alacritty_terminal</span><span class="tag">macOS</span>
           </div>
           <div class="links">
             <a href="https://github.com/onurkacmaz/mesa" target="_blank" rel="noopener">github.com/onurkacmaz/mesa</a>
